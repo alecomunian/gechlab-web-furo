@@ -5,7 +5,7 @@ with the "furo" theme.
 
 ## Set up
 
-To modify this webpage, the main steps are:
+To modify this web-page, the main steps are:
 
 1. Edit the `rst` files according to your needs.
 2. Run `make html` in the main folder. In some cases, if important
@@ -23,5 +23,5 @@ To modify this webpage, the main steps are:
 ## Requirements
 
 To compile the `rst` file you will need a Python development
-enviroment with a number of libraries, incluind for example *sphinx*
+environment with a number of libraries, including for example *sphinx*
 and the theme *furo*.
