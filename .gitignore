@@ -221,3 +221,8 @@ __marimo__/
 # All the backup files created by EMACS
 *~
 
+# Ignore this directory containing some information that is extrated from external files.
+aux/
+
+# Ignore the HTML produced.
+_build/
