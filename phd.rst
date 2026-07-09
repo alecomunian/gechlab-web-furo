@@ -8,7 +8,7 @@ the cultural heritage*.
 
 PhD Students will face advanced themes in the field of groundwater
 hydrology and geophysical methods (from field and lab data acquisition
-to mathematical modelling) for applications to the characterization of
+to mathematical modeling) for applications to the characterization of
 geo-resources (water resources, geothermal resources, cultural
 heritage). Both basic science research and practical applications can
 be addressed by PhD students working in our group. Some possible
@@ -18,7 +18,7 @@ Groundwater hydrology
     Mathematical modeling of flow and transport processes in
     heterogeneous alluvial sediments: scaling and inversion. Applications
     to the study of sustainable exploitation of water resources, to the
-    long-time safety of radioactivewaste disposal sites, to the geothermal
+    long-time safety of radioactive waste disposal sites, to the geothermal
     exploitation of groundwater.
 
 Geoelectrical and electromagnetic prospecting of soils and sediments

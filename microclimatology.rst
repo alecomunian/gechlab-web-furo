@@ -13,7 +13,7 @@ Microclimatology
     Compact Thermal Imaging system, spectral range 7.5 |mum| - 14.0 |mum|.
 
 - Trotec, mod. T3000
-    Multifunction measuring meter equipped with
+    Multi-function measuring meter equipped with
     sensors for measurements of the following quantities: air
     temperature and RH (TS210 SDI); air velocity (TS470 SDI); material
     moisture (resistive, TS0606; capacitive, TS660 SDI; microwave,

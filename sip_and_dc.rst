@@ -30,9 +30,9 @@ system `PicoScope 4424`. These cells permits the execution of SIP
 measurements (dependence of complex electrical resistivity on
 frequency in the interval from 1 mHz to 10 kHz).
 
-*Related Pubblications*:
+*Related Publications*:
 
-- S.Inzoli, M.Giudici, J.A.Huisman "Estimation of sediment texture from spectral induced polarisation data using cluster and principal component analysis", DOI: `10.3997/1873-0604.2016033 <http://dx.doi.org/10.3997/1873-0604.2016033>`_, URI: `http://hdl.handle.net/2434/502625 <http://hdl.handle.net/2434/502625>`_
+- S.Inzoli, M.Giudici, J.A.Huisman "Estimation of sediment texture from spectral induced polarization data using cluster and principal component analysis", DOI: `10.3997/1873-0604.2016033 <http://dx.doi.org/10.3997/1873-0604.2016033>`_, URI: `http://hdl.handle.net/2434/502625 <http://hdl.handle.net/2434/502625>`_
 - S.Inzoli, M.Giudici "A comparison between single- and multi-objective optimization to fit spectral induced polarization data from laboratory measurements on alluvial sediments", DOI: `10.1016/j.jappgeo.2015.09.017 <http://dx.doi.org/10.1016/j.jappgeo.2015.09.017>`_, URI: `http://hdl.handle.net/2434/346101 <http://hdl.handle.net/2434/346101>`_
 - S.Inzoli, M.Giudici "A comparison between single- and multi-objective optimization to fit spectral induced polarization data from laboratory measurements on alluvial sediments", DOI: `10.1016/j.jappgeo.2015.09.017 <http://dx.doi.org/10.1016/j.jappgeo.2015.09.017>`_, URI: `http://hdl.handle.net/2434/346101 <http://hdl.handle.net/2434/346101>`_
 

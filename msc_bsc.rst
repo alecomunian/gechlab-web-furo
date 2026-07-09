@@ -27,4 +27,16 @@ For more information about the courses given by our staff, please see the *Teach
 | :raw-html:`<i class="fa-solid fa-book"></i>` `Silvio Davolio <https://www.unimi.it/en/ugov/person/silvio-davolio>`_
 
 
+MSc and BSc thesis supervised
+***********************************
+
+Hereinafter a non-exhaustive list of the MSc thesis works supervised by one of our lab members.
+(in the table, *LM-XX* are MSc courses codes, *L-XX* are for BSc courses codes). 
+
+
+.. csv-table:: 
+   :file: aux/studenti_merge_AComunian.csv
+   :header-rows: 1
+
+
 

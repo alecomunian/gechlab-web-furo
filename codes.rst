@@ -39,7 +39,7 @@ cmmpy
    :align: right
 
 ``cmmpy`` is a Python implementation of the Comparison Model Method,                               
-a direct inversion method to determine the hydraulic transmissivity of confined acquifers.
+a direct inversion method to determine the hydraulic transmissivity of confined aquifers.
 
 For more details, please see the paper: A.Comunian, M.Giudici "Improving the
 robustness of the Comparison Model Method for the identification of hydraulic transmissivities" - Computers and
