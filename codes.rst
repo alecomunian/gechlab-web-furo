@@ -26,54 +26,10 @@ interpretation of geophysical data including `RADAN
 Code development
 =======================
 
-The Lab. is also involved in code development on
-topics ranging from Inverse problems in hydrogeology to geological
-modeling. See the following sections for more details.
+The Lab. is also involved in code development on topics ranging from
+Inverse problems in hydrogeology to geological modeling. Check our
+|gechlabgithub| for more details.
 
-cmmpy
-----------------------------
-
-.. image:: _images/cmmpy.png
-   :width: 320px
-   :alt: cmmpy
-   :align: right
-
-``cmmpy`` is a Python implementation of the Comparison Model Method,                               
-a direct inversion method to determine the hydraulic transmissivity of confined aquifers.
-
-For more details, please see the paper: A.Comunian, M.Giudici "Improving the
-robustness of the Comparison Model Method for the identification of hydraulic transmissivities" - Computers and
-Geosciences, DOI: `10.1016/j.cageo.2021.104705 <https://doi.org/10.1016/j.cageo.2021.104705>`_
-       
-| The code and the documentation can be downloaded here:                                              
-| |cmmpybitbucket|
-| |cmmpygithub|                                                                          
-| |cmmpyrtd|
-
-
-
-
-hiegeo
-------------------
-
-.. image:: _images/hiegeo.png
-   :alt: hiegeo
-   :width: 320px
-   :align: right
-	   
-``hiegeo`` is Python module to model stratigraphic alluvial
-architectures, constrained by stratigraphic hierarchy and relative
-chronology, described in the paper C.Zuffetti, **A.Comunian**,
-R.Bersezio, P.Renard "A new perspective to model subsurface
-stratigraphy in alluvial hydrogeological basins, introducing
-geological hierarchy and relative chronology" - Computers and
-Geosciences DOI : `10.1016/j.cageo.2020.104506
-<https://doi.org/10.1016/j.cageo.2020.104506>`_
-                                                                                                          
-| To know more and to download the code, please consult also:                                         
-| |hiegeolink|                                   	 	             
-| |hiegeogithub|                                   	 	             
-| |hiegeortd|                                                        	 	             
 
 
 
@@ -96,6 +52,11 @@ Geosciences DOI : `10.1016/j.cageo.2020.104506
     <i class="fa-brands fa-bitbucket"></i>
     <a href="https://bitbucket.org/alecomunian/cmmpy">https://bitbucket.org/alecomunian/cmmpy</a> 
 
+.. |gechlabgithub| raw:: html 
+
+   <i class="fa-brands fa-github"></i>
+   <a href="https://github.com/gechlab">https://github.com/gechlab</a> 
+    
 .. |cmmpygithub| raw:: html 
 
    <i class="fa-brands fa-github"></i>
