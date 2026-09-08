@@ -226,3 +226,5 @@ aux/
 
 # Ignore the HTML produced.
 _build/
+
+tmp/
