@@ -84,6 +84,23 @@ Staff
        | :raw-html:`<i class="fa fa-external-link" aria-hidden="true"></i>` `https://www.unimi.it/en/ugov/person/silvio-davolio  <https://www.unimi.it/en/ugov/person/silvio-davolio>`_
 
 
+   * - .. image:: _images/LM.jpg
+          :width: 160px
+	  :alt: Luca Mortarini
+	  :align: right
+
+
+     - **Luca MORTARINI**
+
+       | Research Fellow, |SSD|: |GEO/12new| (former |GEO/12|)
+       | CV: |LM-CV| 
+       | Publications:                                                                
+       |   - ORCID: `0000-0002-0543-2975 <https://orcid.org/0000-0002-0543-2975>`_
+       |   - IRIS-AIR: |LM-IRIS|
+       | for more info:	
+       | :raw-html:`<i class="fa fa-external-link" aria-hidden="true"></i>` `https://www.unimi.it/en/ugov/person/luca-mortarini  <https://www.unimi.it/en/ugov/person/luca-mortarini>`_
+
+
        
 
 Friends
@@ -220,6 +237,12 @@ Friends
     href="https://air.unimi.it/browse?type=author&order=ASC&rpp=20&authority=rp09662"
     target="_blank"> rp09662 </a>
 
+.. |LM-IRIS| raw:: html
+
+    <a
+    href="https://air.unimi.it/browse?type=author&order=ASC&rpp=20&authority=rp241053"
+    target="_blank"> rp241053 </a>
+    
 
 .. |AC-IRIS| raw:: html
 
@@ -306,7 +329,13 @@ Friends
     <a href="http://www.unimi.it/chiedove/cv/silvio_davolio.pdf">
     pdf <i class="fa fa-file-pdf-o"></i>
     </a>
-    
+
+.. |LM-CV| raw:: html
+
+    <a href="http://www.unimi.it/chiedove/cv/luca_mortarini.pdf">
+    pdf <i class="fa fa-file-pdf-o"></i>
+    </a>
+		 
 
 .. |FF-CV| raw:: html
 

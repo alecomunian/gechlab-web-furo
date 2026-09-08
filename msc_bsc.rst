@@ -25,6 +25,7 @@ For more information about the courses given by our staff, please see the *Teach
 | :raw-html:`<i class="fa-solid fa-book"></i>` `Mauro Giudici <https://www.unimi.it/en/ugov/person/mauro-giudici>`_
 | :raw-html:`<i class="fa-solid fa-book"></i>` `Alessandro Comunian <https://www.unimi.it/en/ugov/person/alessandro-comunian>`_
 | :raw-html:`<i class="fa-solid fa-book"></i>` `Silvio Davolio <https://www.unimi.it/en/ugov/person/silvio-davolio>`_
+| :raw-html:`<i class="fa-solid fa-book"></i>` `Luca Mortarini <https://www.unimi.it/en/ugov/person/luca-mortarini>`_
 
 
 MSc and BSc thesis supervised
